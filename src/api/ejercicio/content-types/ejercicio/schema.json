@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ejercicios",
+  "info": {
+    "singularName": "ejercicio",
+    "pluralName": "ejercicios",
+    "displayName": "Ejercicio"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Frecuencia1": {
+      "type": "enumeration",
+      "enum": [
+        "Diario",
+        "Lunes a Viernes",
+        "Pocas veces al mes",
+        "Varias veces al mes",
+        "No realizo actividad física"
+      ]
+    },
+    "pacientes": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::paciente.paciente",
+      "mappedBy": "ejercicio"
+    }
+  }
+}

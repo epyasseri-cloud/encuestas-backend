@@ -1,0 +1,59 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pacientes",
+  "info": {
+    "singularName": "paciente",
+    "pluralName": "pacientes",
+    "displayName": "Paciente"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "Apellido": {
+      "type": "string",
+      "required": true
+    },
+    "Peso": {
+      "type": "decimal",
+      "required": true
+    },
+    "Estatura": {
+      "type": "decimal",
+      "required": true
+    },
+    "Edad": {
+      "type": "integer",
+      "required": true
+    },
+    "Diabetes": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "Hipertencion": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "enfermedads": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::enfermedad.enfermedad"
+    },
+    "ejercicio": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::ejercicio.ejercicio",
+      "inversedBy": "pacientes"
+    },
+    "estado": {
+      "type": "boolean"
+    }
+  }
+}

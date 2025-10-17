@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "enfermedads",
+  "info": {
+    "singularName": "enfermedad",
+    "pluralName": "enfermedads",
+    "displayName": "Enfermedad"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Nombre": {
+      "type": "string",
+      "required": true
+    },
+    "Estado": {
+      "type": "string",
+      "required": false
+    }
+  }
+}
